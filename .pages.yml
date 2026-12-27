@@ -1,0 +1,110 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: data/projects.json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        collapsible: true
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: category
+            label: Category
+            type: string
+            required: true
+          - name: summary
+            label: Summary
+            type: text
+          - name: cover
+            label: Cover image
+            type: image
+          - name: images
+            label: Gallery images
+            type: image
+            list: true
+          - name: description
+            label: Description (separate paragraphs with an empty line)
+            type: text
+          - name: role
+            label: Role
+            type: string
+          - name: client
+            label: Client
+            type: string
+          - name: year
+            label: Year
+            type: string
+          - name: tools
+            label: Tools
+            type: string
+          - name: link
+            label: External link
+            type: string
+          - name: id
+            label: ID (URL slug, lowercase, no spaces)
+            type: string
+            required: true
+            description: Used in the project link, for example `banki`. Do not change it after sharing the link.
+  - name: site
+    label: Site settings
+    type: file
+    path: data/site.json
+    fields:
+      - name: hero
+        label: Home hero
+        type: object
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: role
+            label: Role
+            type: string
+          - name: tagline
+            label: Tagline
+            type: text
+      - name: links
+        label: Contact and social links
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+            required: true
+          - name: icon
+            label: Icon
+            type: select
+            options:
+              values:
+                - telegram
+                - channel
+                - instagram
+                - linkedin
+                - tiwall
+                - archive
+                - pinterest
+                - email
+                - website
+          - name: url
+            label: URL
+            type: string
+            required: true
+      - name: club_url
+        label: Graphic Designers Club link
+        type: string
+
+settings:
+  content:
+    merge: true

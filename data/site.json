@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "name": "Amin Shahi",
+    "role": "Brand Designer & Strategist",
+    "tagline": "Designing brands through strategy, identity and experience."
+  },
+  "links": [
+    {
+      "label": "Telegram",
+      "icon": "telegram",
+      "url": "https://t.me/aminnshahi"
+    },
+    {
+      "label": "Channel",
+      "icon": "channel",
+      "url": "https://t.me/moujdesign"
+    },
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/aminshahicom"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/amin-shahi-85b253303"
+    },
+    {
+      "label": "Tiwall",
+      "icon": "tiwall",
+      "url": "https://tiwall.com/aminshahi"
+    },
+    {
+      "label": "Theatre Archive",
+      "icon": "archive",
+      "url": "https://isfahantheaters.ir/person/pe-13571/%D8%A7%D9%85%DB%8C%D9%86-%D8%B4%D8%A7%D9%87%DB%8C"
+    },
+    {
+      "label": "Pinterest",
+      "icon": "pinterest",
+      "url": "https://pin.it/3zg640Ky5"
+    }
+  ],
+  "club_url": "https://igdc.ir/"
+}
